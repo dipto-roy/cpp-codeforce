@@ -1,0 +1,1 @@
+{"name":"Local: aaa","url":"/home/dip-roy/Documents/cpp/aaa.cpp","tests":[{"id":1795719935282,"input":"2 2 2","output":"YES"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/dip-roy/Documents/cpp/aaa.cpp","group":"local","local":true}
